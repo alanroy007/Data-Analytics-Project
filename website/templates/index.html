@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NFL Teams Analytics Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>NFL Teams Analytics Dashboard</h1>
+
+    <div class="button-group">
+        <form action="{{ url_for('records') }}" method="get" style="display:inline;">
+            <button type="submit">Show Records</button>
+        </form>
+        <form action="{{ url_for('summary') }}" method="get" style="display:inline;">
+            <button type="submit" class="bonus-btn">Show Summary Statistics</button>
+        </form>
+    </div>
+
+    {% if show_summary %}
+    <div class="summary-box">
+        <h2>Dataset Summary Statistics</h2>
+        <ul>
+            <li><strong>Total Unique NFL Teams:</strong> {{ total_teams }}</li>
+            <li><strong>Teams with Matching PFR IDs:</strong> {{ matching_ids }} out of {{ total_teams }}</li>
+            {% for row in conf_counts %}
+            <li><strong>{{ row['team_conference'] }} Conference Teams:</strong> {{ row['count'] }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
+
+    {% if show_records %}
+    <h2>NFL Team Records</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Team ID</th>
+                <th>Team Name</th>
+                <th>Short Name</th>
+                <th>PFR ID</th>
+                <th>Conference</th>
+                <th>ID Match</th>
+                <th>Conf Length</th>
+            </tr>
+        </thead>
+        <tbody>
+        {% for team in teams %}
+            <tr>
+                <td>{{ team['team_id'] }}</td>
+                <td>{{ team['team_name'] }}</td>
+                <td>{{ team['team_name_short'] }}</td>
+                <td>{{ team['team_id_pfr'] }}</td>
+                <td>{{ team['team_conference'] }}</td>
+                <td>{{ 'Yes' if team['id_match'] == 1 else 'No' }}</td>
+                <td>{{ team['conf_len'] }}</td>
+            </tr>
+        {% else %}
+            <tr><td colspan="7">No records found.</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <h2>Number of Teams by Conference</h2>
+    <div class="chart"><canvas id="nflChart"></canvas></div>
+    <script>
+        new Chart(document.getElementById('nflChart'), {
+            type: 'bar',
+            data: {
+                labels: {{ chart_labels | tojson }},
+                datasets: [{
+                    label: 'Total Teams',
+                    data: {{ chart_values | tojson }},
+                    backgroundColor: ['#003366', '#b30000']
+                }]
+            },
+            options: { scales: { y: { beginAtZero: true, ticks: { stepSize: 2 } } } }
+        });
+    </script>
+    {% endif %}
+</body>
+</html>
