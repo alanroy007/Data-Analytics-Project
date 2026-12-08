@@ -11,3 +11,12 @@ A Flask web application that displays cleaned National Football League (NFL) tea
 1. `pip install -r requirements.txt`
 2. `python website/app.py`
 3. Open `http://localhost:5000` in your browser.
+## Screenshots
+### Home Page
+![Home Page](SS1_homepage.png)
+
+### Records Table & Bar Graph
+![Records and Graph](SS2_showrecord.png)
+
+### Summary Statistics (Bonus)
+![Summary Statistics](SS3_%20showstat.png)
