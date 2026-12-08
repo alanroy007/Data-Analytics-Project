@@ -1,0 +1,45 @@
+team_name,team_name_short,team_id,team_id_pfr,team_conference,id_match,conf_len
+Arizona Cardinals,Cardinals,ARI,CRD,NFC,False,3
+Atlanta Falcons,Falcons,ATL,ATL,NFC,True,3
+Baltimore Colts,Colts,IND,CLT,AFC,False,3
+Baltimore Ravens,Ravens,BAL,RAV,AFC,False,3
+Boston Patriots,Patriots,NE,NWE,AFC,False,3
+Buffalo Bills,Bills,BUF,BUF,AFC,True,3
+Carolina Panthers,Panthers,CAR,CAR,NFC,True,3
+Chicago Bears,Bears,CHI,CHI,NFC,True,3
+Cincinnati Bengals,Bengals,CIN,CIN,AFC,True,3
+Cleveland Browns,Browns,CLE,CLE,AFC,True,3
+Dallas Cowboys,Cowboys,DAL,DAL,NFC,True,3
+Denver Broncos,Broncos,DEN,DEN,AFC,True,3
+Detroit Lions,Lions,DET,DET,NFC,True,3
+Green Bay Packers,Packers,GB,GNB,NFC,False,3
+Houston Oilers,Oilers,TEN,OTI,AFC,False,3
+Houston Texans,Texans,HOU,HTX,AFC,False,3
+Indianapolis Colts,Colts,IND,CLT,AFC,False,3
+Jacksonville Jaguars,Jaguars,JAX,JAX,AFC,True,3
+Kansas City Chiefs,Chiefs,KC,KAN,AFC,False,3
+Las Vegas Raiders,Raiders,LVR,RAI,AFC,False,3
+Los Angeles Chargers,Chargers,LAC,SDG,AFC,False,3
+Los Angeles Raiders,Raiders,LVR,RAI,AFC,False,3
+Los Angeles Rams,Rams,LAR,RAM,NFC,False,3
+Miami Dolphins,Dolphins,MIA,MIA,AFC,True,3
+Minnesota Vikings,Vikings,MIN,MIN,NFC,True,3
+New England Patriots,Patriots,NE,NWE,AFC,False,3
+New Orleans Saints,Saints,NO,NOR,NFC,False,3
+New York Giants,Giants,NYG,NYG,NFC,True,3
+New York Jets,Jets,NYJ,NYJ,NFC,True,3
+Oakland Raiders,Raiders,LVR,RAI,AFC,False,3
+Philadelphia Eagles,Eagles,PHI,PHI,NFC,True,3
+Phoenix Cardinals,Cardinals,ARI,CRD,NFC,False,3
+Pittsburgh Steelers,Steelers,PIT,PIT,AFC,True,3
+San Diego Chargers,Chargers,LAC,SDG,AFC,False,3
+San Francisco 49ers,49ers,SF,SFO,NFC,False,3
+Seattle Seahawks,Seahawks,SEA,SEA,NFC,True,3
+St. Louis Cardinals,Cardinals,ARI,ARI,NFC,True,3
+St. Louis Rams,Rams,LAR,RAM,NFC,False,3
+Tampa Bay Buccaneers,Buccaneers,TB,TAM,NFC,False,3
+Tennessee Oilers,Oilers,TEN,OTI,AFC,False,3
+Tennessee Titans,Titans,TEN,OTI,AFC,False,3
+Washington Commanders,Washington,WAS,WAS,NFC,True,3
+Washington Football Team,Washington,WAS,WAS,NFC,True,3
+Washington Redskins,Washington,WAS,WAS,NFC,True,3
