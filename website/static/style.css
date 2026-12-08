@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 30px; background: #f4f6f9; color: #243447; }
+.button-group { margin-bottom: 20px; }
+button { background: #003366; color: white; padding: 12px 20px; border: 0; border-radius: 5px; cursor: pointer; font-size: 15px; margin-right: 10px; }
+.bonus-btn { background: #1b6ca8; }
+.summary-box { background: white; padding: 20px; border-left: 5px solid #003366; margin-bottom: 25px; max-width: 600px; }
+table { width: 100%; border-collapse: collapse; background: white; margin-bottom: 30px; }
+th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+th { background: #003366; color: white; }
+.chart { max-width: 700px; background: white; padding: 20px; border: 1px solid #ddd; }
